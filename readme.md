@@ -1,5 +1,10 @@
 # Leetcode problems
 
+## 1. [Two Sum](https://leetcode.com/problems/two-sum/description/)
+
+Given an array of integers nums and an integer target, return indices of the two numbers such that they add up to target.
+
+
 ## 5. [Longest Palindromic substring](https://leetcode.com/problems/longest-palindromic-substring/)
 
 Given a string s, return the longest palindromic substring in s. 
